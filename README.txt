@@ -14,7 +14,7 @@ SANCHEZ STUDIO — портфолио
 Контактная кнопка и ссылки на услуги ведут напрямую в Telegram: https://t.me/oguzok3351
 
 Сайты в портфолио:
-BLACKLION: https://sanchezami.github.io/Black-line-/
+BLACKLION: https://sanchezami.github.io/Black-lion-/
 WANDER TRAVEL: https://sanchezami.github.io/Wander-travel/
 SPEED RACER: https://sanchezami.github.io/Speed-racer-/
 WOODFORM: https://sanchezami.github.io/woodform/
