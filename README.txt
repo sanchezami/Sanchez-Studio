@@ -1,6 +1,22 @@
 SANCHEZ STUDIO — портфолио
-Файлы сайта: index.html, style.css, script.js.
-Для публикации на GitHub Pages загрузите все три файла в корень репозитория и включите Pages для ветки main / root.
-Контакт Telegram: @sanchez_web.
-Ссылки на проекты прописаны в index.html. Проверьте их перед публикацией.
-Проекты обозначены как концепции/демонстрационные работы, а не как реальные клиентские кейсы.
+
+Файлы:
+- index.html — главная страница
+- style.css — оформление и адаптивная версия
+- script.js — мобильное меню
+
+Как опубликовать на GitHub Pages:
+1. Создайте новый репозиторий (например, sanchez-studio).
+2. Загрузите в корень репозитория все три файла.
+3. Откройте Settings → Pages.
+4. Выберите Deploy from a branch → main → /(root) → Save.
+
+Контактная кнопка и ссылки на услуги ведут напрямую в Telegram: https://t.me/oguzok3351
+
+Сайты в портфолио:
+BLACKLION: https://sanchezami.github.io/Black-line-/
+WANDER TRAVEL: https://sanchezami.github.io/Wander-travel/
+SPEED RACER: https://sanchezami.github.io/Speed-racer-/
+WOODFORM: https://sanchezami.github.io/woodform/
+
+Примечание: визуальные превью проектов на странице — оформленные обложки-концепции, ссылки открывают сами сайты.

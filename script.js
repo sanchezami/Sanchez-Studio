@@ -1,19 +1,5 @@
-const menuToggle = document.getElementById("menuToggle");
-const nav = document.getElementById("nav");
-menuToggle?.addEventListener("click", () => {
-  const opened = nav.classList.toggle("open");
-  menuToggle.setAttribute("aria-expanded", String(opened));
-});
-nav?.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
-  nav.classList.remove("open");
-  menuToggle?.setAttribute("aria-expanded", "false");
-}));
-const observer = new IntersectionObserver(entries => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add("visible");
-      observer.unobserve(entry.target);
-    }
-  });
-}, { threshold: 0.12 });
-document.querySelectorAll(".reveal").forEach(item => observer.observe(item));
+const toggle=document.getElementById('menuToggle');
+const nav=document.getElementById('nav');
+if(toggle&&nav){toggle.addEventListener('click',()=>{const open=nav.classList.toggle('open');toggle.setAttribute('aria-expanded',String(open));});nav.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{nav.classList.remove('open');toggle.setAttribute('aria-expanded','false')}));}
+// Close the mobile menu with Escape.
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav&&toggle){nav.classList.remove('open');toggle.setAttribute('aria-expanded','false')}});
