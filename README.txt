@@ -16,7 +16,7 @@ SANCHEZ STUDIO — портфолио
 Сайты в портфолио:
 BLACKLION: https://sanchezami.github.io/Black-lion-/
 WANDER TRAVEL: https://sanchezami.github.io/Wander-travel/
-SPEED RACER: https://sanchezami.github.io/Speed-racer-/
+SPEED CHAMPIONS: https://sanchezami.github.io/Speed-racer-/
 WOODFORM: https://sanchezami.github.io/woodform/
 
-Примечание: визуальные превью проектов на странице — оформленные обложки-концепции, ссылки открывают сами сайты.
+Примечание: превью в портфолио используют реальные скриншоты проектов. Дополнительные скриншоты показаны в небольших карточках поверх основных изображений. Все изображения находятся в папке assets/.
